@@ -110,7 +110,7 @@
 
 ## 聯絡方式與致謝 (Contact & Credits)
 
-- **專案發起人 / 維護者**：感謝您關注或使用這個 YouTube 字幕工具。如有問題歡迎於 Issue 區回報。
+- **專案發起人 / 維護者**：感謝您關注或使用這個 YouTube 字幕工具。如有問題歡迎聯絡yuyingni930518@gmail.com回報。
 - **核心庫致謝**：
   - 首要感謝 [yt-dlp](https://github.com/yt-dlp/yt-dlp) 專案提供強大且持續更新的 YouTube 影片/播放清單解析能力。
   - 感謝 [discord.py](https://discordpy.readthedocs.io/) 提供穩定、直覺的 Python Discord API 封裝。
